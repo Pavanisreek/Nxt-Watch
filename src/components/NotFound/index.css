@@ -1,0 +1,49 @@
+.con {
+  display: flex;
+
+  min-height: 100vh;
+}
+
+.con1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-left: 70px;
+}
+
+.head {
+  font-size: 26px;
+  font-family: 'Roboto';
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .head {
+    font-size: 34px;
+  }
+}
+
+.para {
+  font-size: 16px;
+  font-family: 'Roboto';
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .para {
+    font-size: 20px;
+  }
+}
+
+.image {
+  width: 400px;
+}
+
+@media screen and (max-width: 768px) {
+  .image {
+    width: 250px;
+  }
+}

@@ -1,0 +1,56 @@
+.liCon {
+  background: none;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  margin-bottom: 20px;
+  margin-left: 20px;
+}
+@media screen and (min-width: 768px) {
+  .liCon {
+    width: 280px;
+    margin-bottom: 30px;
+    margin-right: 20px;
+  }
+}
+
+.liImg {
+  width: 100%;
+}
+
+.an {
+  display: flex;
+  justify-content: flex-start;
+  width: 100%;
+}
+
+.mn {
+  width: 30px;
+  height: 30px;
+  border-radius: 50px;
+  margin: 20px;
+}
+
+.amn {
+  font-family: 'Roboto';
+  font-size: 15px;
+}
+
+.amnn {
+  font-family: 'Roboto';
+  font-size: 13px;
+}
+
+.amnnn {
+  font-family: 'Roboto';
+  font-size: 12px;
+}
+
+.dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  padding-left: 5px;
+  padding-right: 5px;
+}

@@ -1,0 +1,29 @@
+.liConn {
+  width: 48%;
+  margin-bottom: 30px;
+  margin-right: 10px;
+}
+
+@media screen and (min-width: 768px) {
+  .liConn {
+    width: 32%;
+  }
+}
+
+.liImg1 {
+  width: 100%;
+  height: 300px;
+}
+
+.ad {
+  font-family: 'Roboto';
+  font-size: 12px;
+  font-weight: 300;
+}
+
+@media screen and (min-width: 768px) {
+  .ad {
+    font-size: 18px;
+    font-weight: 400;
+  }
+}

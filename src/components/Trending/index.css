@@ -1,0 +1,60 @@
+.load {
+  display: flex;
+  justify-content: center;
+}
+.trending {
+  display: flex;
+  min-height: 100vh;
+}
+.trending123 {
+  display: flex;
+  list-style-type: none;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-right: 10px;
+}
+
+.trending111 {
+  width: 100%;
+  background-color: #ebebeb;
+  display: flex;
+  align-items: center;
+  padding: 28px 0px 28px 34px;
+}
+
+.trr {
+  background-color: #d7dfe9;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100%;
+  margin-right: 10px;
+}
+
+@media screen and (min-width: 768px) {
+  .trr {
+    width: 70px;
+    height: 70px;
+  }
+}
+
+.trendHead {
+  font-family: 'Roboto';
+  font-size: 24px;
+  font-weight: bold;
+  color: #212121;
+}
+
+@media screen and (min-width: 768px) {
+  .trendHead {
+    font-size: 42px;
+  }
+}
+
+.trending11 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}

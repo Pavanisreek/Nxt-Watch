@@ -1,0 +1,98 @@
+.savedd {
+  display: flex;
+  min-height: 100vh;
+}
+
+.saved {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.saveIcon {
+  color: #ff0000;
+  background-color: #cbd5e1;
+  width: 50px;
+  height: 50px;
+  margin-right: 10px;
+  border-radius: 100%;
+  padding: 12px;
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+@media screen and (min-width: 768px) {
+  .saveIcon {
+    width: 80px;
+    height: 80px;
+    padding: 20px;
+  }
+}
+
+.saved1 {
+  display: flex;
+  padding-left: 20px;
+  width: 100%;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  background-color: #ebebeb;
+}
+
+@media screen and (min-width: 768px) {
+  .saved1 {
+    height: auto;
+    min-height: 100px;
+    max-height: 150px;
+  }
+}
+
+.savedHead {
+  font-family: 'Roboto';
+  font-size: 24px;
+  font-weight: bold;
+}
+
+@media screen and (min-width: 768px) {
+  .savedHead {
+    font-size: 40px;
+  }
+}
+
+.ulconn1 {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  margin: 0px;
+  padding: 0px;
+}
+
+.noSaved {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: none;
+  padding-top: 30px;
+}
+
+.noImg {
+  width: 200px;
+}
+@media screen and (min-width: 768px) {
+  .noImg {
+    width: 450px;
+  }
+}
+
+.noHead {
+  font-family: 'Roboto';
+  font-size: 25px;
+  text-align: center;
+}
+
+.noPara {
+  font-family: 'Roboto';
+  font-size: 18px;
+
+  text-align: center;
+}

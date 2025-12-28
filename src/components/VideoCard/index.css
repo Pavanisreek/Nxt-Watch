@@ -1,0 +1,8 @@
+.videoCard {
+  display: flex;
+}
+
+.load {
+  display: flex;
+  justify-content: center;
+}

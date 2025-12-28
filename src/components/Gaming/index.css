@@ -1,0 +1,12 @@
+.c1 {
+  width: 300px;
+}
+
+.trendVideo {
+  display: flex;
+  list-style-type: none;
+  flex-wrap: wrap;
+  padding-left: 20px;
+  padding-right: 20px;
+  justify-content: space-between;
+}
